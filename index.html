@@ -112,6 +112,7 @@ em,.it{font-style:italic}
 .fam p{font-style:italic}.fam p span{display:inline-block;white-space:nowrap}
 .req,.fam p{text-wrap:balance}
 .amp{font-family:var(--script);font-size:36px;margin:14px 0 4px;line-height:1.2}
+.vow{font-size:34px;line-height:1.25;text-wrap:balance}
 .when b{font-weight:600;font-size:16.5px;letter-spacing:.02em}
 
 /* ---- scratch ---- */
@@ -180,25 +181,6 @@ em,.it{font-style:italic}
 .cell b{display:block;font-weight:400;font-size:clamp(20px,6vw,27px);font-variant-numeric:tabular-nums}
 .cell span{font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
 
-/* ---- moments ---- */
-#moments{padding:60px 14px 30px}
-#gal{position:relative;margin:46px auto 0;width:100%;aspect-ratio:400/520;touch-action:pan-y}
-#gal .slides{position:absolute;inset:0;clip-path:url(#winclip)}
-#gal .slides>*{position:absolute;left:10%;top:10%;width:80%;height:80%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .9s,transform 1.4s}
-#gal .slides>.on{opacity:1;transform:none}
-#gal>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;filter:drop-shadow(0 9px 16px rgba(130,85,20,.3))}
-.ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#8b7467}
-.ph svg{width:74px;height:74px;opacity:.75}
-.nav{position:absolute;top:62%;margin-top:-22px;width:44px;height:44px;border-radius:50%;border:1px solid #fff;background:#fffdfb;box-shadow:0 3px 12px rgba(110,90,60,.25);cursor:pointer;display:grid;place-items:center;z-index:3}
-.nav svg{width:18px;height:18px}.nav.p{left:-8px}.nav.n{right:-8px}
-.cap{margin-top:26px}
-#thumbs{display:flex;justify-content:center;gap:10px;margin-top:16px}
-#thumbs button{position:relative;width:58px;height:74px;border:0;background:none;cursor:pointer;opacity:.6;transition:opacity .4s,transform .4s;border-radius:28px 28px 8px 8px}
-#thumbs button[aria-current=true]{opacity:1;transform:translateY(-4px) scale(1.06)}
-#thumbs .im{position:absolute;inset:8px 7px 7px;overflow:hidden;border-radius:24px 24px 4px 4px;display:grid;place-items:center;font-size:17px;color:#8b7467}
-#thumbs .im img{width:100%;height:100%;object-fit:cover}
-#thumbs svg{position:absolute;inset:0;width:100%;height:100%}
-
 /* ---- rsvp ---- */
 #rsvp{padding:60px 14px 40px}
 #rsvp h2{font-size:clamp(42px,12.8vw,60px);white-space:nowrap}
@@ -266,7 +248,8 @@ em,.it{font-style:italic}
     <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3dfa6"/><stop offset=".45" stop-color="#c79f4e"/><stop offset=".7" stop-color="#eed797"/><stop offset="1" stop-color="#b98d3d"/></linearGradient>
     <linearGradient id="gGreen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b9c56f"/><stop offset=".5" stop-color="#98a94b"/><stop offset="1" stop-color="#b3bf66"/></linearGradient>
     <linearGradient id="gWing" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7ccd0"/><stop offset="1" stop-color="#da8b98"/></linearGradient>
-    <clipPath id="winclip" clipPathUnits="objectBoundingBox"><path id="winp" transform="scale(.0025 .00192308)"/></clipPath>
+    <linearGradient id="gRoyal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0b5"/><stop offset=".18" stop-color="#e2b94f"/><stop offset=".36" stop-color="#b17c22"/><stop offset=".5" stop-color="#f7dc88"/><stop offset=".66" stop-color="#cf9b35"/><stop offset=".84" stop-color="#f4d67c"/><stop offset="1" stop-color="#a06c1a"/></linearGradient>
+    <radialGradient id="gRuby" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#f7899c"/><stop offset=".45" stop-color="#b8193f"/><stop offset="1" stop-color="#5e0a20"/></radialGradient>
   </defs>
   <symbol id="bfly" viewBox="0 0 60 50"><g class="w">
     <path d="M30 25C24 8 8 0 3 6s2 22 25 21z" fill="url(#gWing)"/><path d="M30 25C36 8 52 0 57 6s-2 22-25 21z" fill="url(#gWing)"/>
@@ -325,16 +308,15 @@ em,.it{font-style:italic}
       <p class="req rv">we request the honour<br>of your presence<br>at the wedding celebration of</p>
       <div class="rdiv rv"><i></i><img src="data:," data-art="rose" alt=""><i></i></div>
       <h2 class="script nm wr">Mohini</h2>
-      <div class="fam rv"><span class="label">Daughter of</span><p><span>Nand Kishore Singh</span> <span>&amp; Geeta Singh,</span><br><span>and Late Arvind Kumar Singh</span> <span>&amp; Mansi Singh</span></p>
-        <span class="label">Granddaughter of</span><p><span>Late Ram Kishore Singh</span> <span>&amp; Ramdulari Singh</span></p></div>
+      <div class="fam rv"><span class="label">Granddaughter of</span><p><span>Late Ram Kishore Singh</span> <span>&amp; Ramdulari Singh</span></p>
+        <span class="label">Daughter of</span><p><span>Nand Kishore Singh</span> <span>&amp; Geeta Singh,</span><br><span>and Late Arvind Kumar Singh</span> <span>&amp; Mansi Singh</span></p></div>
       <p class="amp rv">&amp;</p>
       <h2 class="script nm wr">Lavesh</h2>
-      <div class="fam rv"><span class="label">Son of</span><p><span>Jagdish Teckchandani</span> <span>&amp; Varsha Teckchandani</span></p>
-        <span class="label">Grandson of</span><p><span>Late Gobindram Teckchandani</span> <span>&amp; Late Kamla Teckchandani</span></p></div>
+      <div class="fam rv"><span class="label">Grandson of</span><p><span>Late Gobindram Teckchandani</span> <span>&amp; Late Kamla Teckchandani</span></p>
+        <span class="label">Son of</span><p><span>Jagdish Teckchandani</span> <span>&amp; Varsha Teckchandani</span></p></div>
       <div class="rdiv rv"><i></i><img src="data:," data-art="rose" alt=""><i></i></div>
-      <p class="when rv"><b>Tuesday, 16 February 2027</b></p>
-      <p class="label rv" style="margin:8px 0 2px;font-size:10.5px">Venue</p>
-      <p class="rv">Citizen Hotel, Juhu</p>
+      <p class="script vow wr">Two hearts, one promise, one beautiful journey.</p>
+      <p class="it rv" style="margin-top:12px;font-size:16px">Join us as we begin our forever</p>
     </div>
   </div>
 </section>
@@ -366,7 +348,7 @@ em,.it{font-style:italic}
       <h3 class="script wr">Haldi &amp;<br>Ring Ceremony</h3><span class="dot"></span>
       <p class="label rv">Sunday</p>
       <p class="row dte rv"><svg><use href="#iCal"/></svg>14 February 2027</p>
-      <p class="row rv"><svg><use href="#iClk"/></svg>6:30 pm onwards</p>
+      <p class="row rv"><svg><use href="#iClk"/></svg>7:00 pm onwards</p>
       <p class="row place rv"><svg><use href="#iPin"/></svg>Karmveer Sports Club</p>
       <p class="addr rv">Four Bungalows, Andheri West</p>
       <p class="row label dc rv"><svg><use href="#iDrs"/></svg>Dress code</p>
@@ -382,7 +364,8 @@ em,.it{font-style:italic}
       <h3 class="script wr">Wedding</h3><span class="dot"></span>
       <p class="label rv">Tuesday</p>
       <p class="row dte rv"><svg><use href="#iCal"/></svg>16 February 2027</p>
-      <p class="row rv"><svg><use href="#iClk"/></svg>2:00 pm (varmala 5:15 pm)</p>
+      <p class="row rv"><svg><use href="#iClk"/></svg>Sanskar Vidhi 2:00 pm</p>
+      <p class="rv">(Jaimala 4:15 pm)</p>
       <p class="row place rv"><svg><use href="#iPin"/></svg>Citizen Hotel</p>
       <p class="addr rv">Juhu</p>
       <p class="row label dc rv"><svg><use href="#iDrs"/></svg>Dress code</p>
@@ -421,20 +404,6 @@ em,.it{font-style:italic}
   <p class="it rv" id="cdNote">Until we say “I do”</p>
 </section>
 
-<!-- ============ OUR MOMENTS ============ -->
-<section id="moments">
-  <p class="label rv">Captured with love</p>
-  <h2 class="script wr">Our Moments</h2>
-  <div id="gal" class="rv" role="group" aria-label="Photo gallery">
-    <div class="slides"></div>
-    <svg viewBox="0 0 400 520" aria-hidden="true" id="gframe"></svg>
-    <button class="nav p" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg></button>
-    <button class="nav n" aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg></button>
-  </div>
-  <p class="it cap rv">Forever starts here</p>
-  <div id="thumbs" class="rv"></div>
-</section>
-
 <!-- ============ RSVP ============ -->
 <section id="rsvp">
   <p class="label rv">Kindly reply on WhatsApp</p>
@@ -462,7 +431,7 @@ em,.it{font-style:italic}
   <p class="msg rv">for your love and blessings.<br>Our celebration will not<br>be complete without you.</p>
   <p class="it wl rv">With love,</p>
   <p class="script sig wr">Mohini &amp; Lavesh</p>
-  <p class="rv">&amp; the Singh and Teckchandani families</p>
+  <p class="rv">Singh &amp; Teckchandani Families</p>
   <p class="label bl rv">Leave us a blessing</p>
   <button class="pill rv" id="blessBtn"><span class="bf"><svg><use href="#bfly"/></svg></span>Send a blessing</button>
   <p class="it tiny rv" id="bmsg" aria-live="polite">A butterfly will carry it up to us.</p>
@@ -491,17 +460,12 @@ em,.it{font-style:italic}
 
 <script>
 document.querySelectorAll('[data-art]').forEach(i=>i.src=document.querySelector('[data-src='+i.dataset.art+']').src);
-/* =====================================================================
-   YOUR FILES: put these next to index.html, or change the names here.
-   Until a file exists, a placeholder is shown (photos) or the music
-   button simply says no song has been added.
-   ===================================================================== */
+/* Your song: keep music.mp3 in the same folder as index.html. */
 const CONFIG = {
-  photos: ['photo-1.jpg', 'photo-2.jpg', 'photo-3.jpg', 'photo-4.jpg'],   // portrait 4:5 works best
   music: 'music.mp3',
   whatsapp: 'https://wa.me/918169156317',
   weddingTime: '2027-02-16T14:00:00+05:30',
-  frame: 'wine',        // photo frame + countdown band: 'wine' (wine red + gold) or 'gold' (all gold)
+  frame: 'wine',        // countdown band: 'wine' (wine red + gold) or 'gold' (all gold)
   autoScrollSpeed: 95   // pixels per second; 0 turns auto-scroll off
 };
 
@@ -693,69 +657,6 @@ $$('.hp').forEach(p => p.setAttribute('d', HP));
   $('#cd').innerHTML = ['Days','Hours','Mins','Secs'].map(l => `<div class="cell"><svg viewBox="0 0 80 104" aria-hidden="true"><path d="${arch}" fill="#fffdfb" stroke="#7a4f12" stroke-width="9.500"/><path d="${arch}" fill="none" stroke="url(#gRoyal)" stroke-width="8.500"/><path d="${arch}" fill="none" stroke="${CONFIG.frame === 'gold' ? '#a8741f' : '#5f1428'}" stroke-width="4.200"/><path d="${arch}" fill="none" stroke="#fff3c9" stroke-width="2.100" stroke-linecap="round" stroke-dasharray="0 4.300"/><path d="M40 8C35 1 27 1 23 6 29 5 33 8 40 11 47 8 51 5 57 6 53 1 45 1 40 8Z" fill="url(#gRoyal)" stroke="#7a4f12" stroke-width=".8"/><circle cx="40" cy="6" r="5.400" fill="url(#gRoyal)" stroke="#7a4f12" stroke-width=".7"/><circle cx="40" cy="6" r="3.500" fill="url(#gRuby)"/><circle cx="38.900" cy="4.800" r=".9" fill="#fff" fill-opacity=".85"/></svg><div><b>0</b><span>${l}</span></div></div>`).join('');
   const b = $$('#cd b'), T = +new Date(CONFIG.weddingTime);
   (function tick() { const s = Math.max(0, Math.floor((T - Date.now()) / 1000)); [Math.floor(s/86400), Math.floor(s/3600)%24, Math.floor(s/60)%60, s%60].forEach((v, i) => b[i].textContent = i ? String(v).padStart(2, '0') : v); if (s) setTimeout(tick, 1000 - Date.now() % 1000); else $('#cdNote').textContent = 'We said “I do”'; })();
-})();
-
-/* ---------- gallery ---------- */
-(function () {
-  const outer = 'M200 8C214 30 240 34 268 36 300 36 322 40 332 62 340 78 362 78 374 90 392 106 390 128 384 146 382 156 384 166 384 180V340C384 354 382 364 384 374 390 392 392 414 374 430 362 442 340 442 332 458 322 480 300 484 268 484 240 486 214 490 200 512 186 490 160 486 132 484 100 484 78 480 68 458 60 442 38 442 26 430 8 414 10 392 16 374 18 364 16 354 16 340V180C16 166 18 156 16 146 10 128 8 106 26 90 38 78 60 78 68 62 78 40 100 36 132 36 160 34 186 30 200 8Z';
-  const inner = 'M200 58C222 68 246 66 268 67 290 68 302 74 308 88 314 102 336 104 346 114 354 122 354 134 352 146V374C354 386 354 398 346 406 336 416 314 418 308 432 302 446 290 452 268 453 246 454 222 452 200 462 178 452 154 454 132 453 110 452 98 446 92 432 86 418 64 416 54 406 46 398 46 386 48 374V146C46 134 46 122 54 114 64 104 86 102 92 88 98 74 110 68 132 67 154 66 178 68 200 58Z';
-  const mid = 'M200 34C216 48 242 51 268 51 296 52 312 58 320 75 328 90 350 90 360 102 372 114 370 130 368 146V374C370 390 372 406 360 418 350 430 328 430 320 445 312 462 296 468 268 469 242 469 216 472 200 486 184 472 158 469 132 469 104 468 88 462 80 445 72 430 50 430 40 418 28 406 30 390 32 374V146C30 130 28 114 40 102 50 90 72 90 80 75 88 58 104 52 132 51 158 51 184 48 200 34Z';
-  $('#winp').setAttribute('d', inner);
-  const s = $('#gframe'), t = document.createElementNS(NS, 'path'); t.setAttribute('d', mid);
-  const wine = CONFIG.frame !== 'gold';
-  const L = t.getTotalLength(), n = 11, q = [];                // one quarter of scrollwork, mirrored into four
-  for (let i = 0; i < n; i++) {
-    const at = 34 + (L / 4 - 34) * (i + .5) / n, a = t.getPointAtLength(at - 2), b = t.getPointAtLength(at + 2), r = Math.atan2(b.y - a.y, b.x - a.x) * 57.3, f = i % 2 ? 1 : -1;
-    q.push(`<g transform="translate(${((a.x+b.x)/2).toFixed(1)} ${((a.y+b.y)/2).toFixed(1)}) rotate(${r.toFixed(1)}) scale(1 ${f})">
-      <path d="M-13 5C-8 8-2 5 0 0 2-6 9-8 11-3 12 1 7 3 6 0" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round"/>
-      <path d="M-1 2C2 7 8 8 13 5 9 3 4 1-1 2ZM-3 4C-8 4-10 0-9-5-5-4-2-1-3 4ZM2-4C1-7 3-9 6-9 6-7 4-5 2-4Z" fill="currentColor"/></g>`);
-  }
-  const fleur = `<path d="M0-15C5-10 5-4 0 1-5-4-5-10 0-15ZM-2 1C-5-6-12-9-15-4-16 1-11 3-9 0-9 4-5 5-2 1ZM2 1C5-6 12-9 15-4 16 1 11 3 9 0 9 4 5 5 2 1ZM-6 3H6V6H-6Z" fill="currentColor"/>`;
-  const orn = `<g id="qtr">${q.join('')}</g><use href="#qtr" transform="translate(400 0) scale(-1 1)"/><use href="#qtr" transform="translate(0 520) scale(1 -1)"/><use href="#qtr" transform="translate(400 520) scale(-1 -1)"/>`;
-  const gem = (x, y, r, c = 'gRuby') => `<g transform="translate(${x} ${y})"><circle r="${r+3.2}" fill="url(#gRoyal)" stroke="#7a4f12" stroke-width=".8"/>${[...Array(10)].map((_, k) => `<circle cx="${(Math.cos(k*.6283)*(r+1.6)).toFixed(1)}" cy="${(Math.sin(k*.6283)*(r+1.6)).toFixed(1)}" r="1.1" fill="#fff6d8"/>`).join('')}<circle r="${r}" fill="url(#${c})"/><path d="M${-r*.5} ${-r*.2}A${r*.6} ${r*.6} 0 0 1 ${r*.1} ${-r*.6}" stroke="#fff" stroke-opacity=".8" stroke-width="1.300" fill="none" stroke-linecap="round"/></g>`;
-  const leafy = `<path d="M0 0C10-13 27-16 41-9 47-6 47 2 41 3 36 3 35-3 39-4 30-9 17-5 8 4ZM12-8C14-17 22-22 31-20 28-14 21-10 12-8ZM24-11C29-19 38-20 45-16 40-11 32-9 24-11Z" fill="url(#gRoyal)" stroke="#8a5c17" stroke-width=".9"/>`;
-  const crest = `<g><use href="#lfy" transform="translate(12 28)"/><use href="#lfy" transform="translate(-12 28) scale(-1 1)"/>
-    <path d="M-25 17L-31-12-20 1-16-20-7-1 0-29 7-1 16-20 20 1 31-12 25 17C10 12-10 12-25 17Z" fill="url(#gRoyal)" stroke="#7a4f12" stroke-width="1.200" stroke-linejoin="round"/>
-    <path d="M-25 17C-10 12 10 12 25 17L24 25C10 20-10 20-24 25Z" fill="url(#gRoyal)" stroke="#7a4f12" stroke-width="1.200"/>
-    ${[[-31,-14],[-16,-22],[0,-31],[16,-22],[31,-14]].map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="3.400" fill="#fffaf0" stroke="#b98d3d"/>`).join('')}
-    ${[-17,-9,9,17].map(x => `<circle cx="${x}" cy="${(18.200+Math.abs(x)*.1).toFixed(1)}" r="1.700" fill="#fff6d8"/>`).join('')}<path d="M0-11L5 0 0 9-5 0Z" fill="url(#gRuby)" stroke="#7a4f12" stroke-width=".8"/><circle cy="18" r="2.800" fill="url(#gRuby)" stroke="#7a4f12" stroke-width=".7"/></g>`;
-  s.innerHTML = `<defs>
-      <linearGradient id="gRoyal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0b5"/><stop offset=".18" stop-color="#e2b94f"/><stop offset=".36" stop-color="#b17c22"/><stop offset=".5" stop-color="#f7dc88"/><stop offset=".66" stop-color="#cf9b35"/><stop offset=".84" stop-color="#f4d67c"/><stop offset="1" stop-color="#a06c1a"/></linearGradient>
-      <radialGradient id="gRuby" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#f7899c"/><stop offset=".45" stop-color="#b8193f"/><stop offset="1" stop-color="#5e0a20"/></radialGradient>
-      <g id="lfy">${leafy}</g><g id="orn">${orn}</g><g id="flz">${fleur}</g></defs>
-    ${[[338,55,42],[62,55,-42],[338,465,138],[62,465,-138]].map(p => `<use href="#flz" color="#b9852a" transform="translate(${p[0]} ${p[1]}) rotate(${p[2]}) scale(1.250)"/>`).join('')}
-    <path d="${outer}${inner}" fill-rule="evenodd" fill="url(#gRoyal)" stroke="#7a4f12" stroke-width="8" stroke-linejoin="round"/>
-    <path d="${outer}" fill="none" stroke="url(#gRoyal)" stroke-width="6.500" stroke-linejoin="round"/>
-    <path d="${outer}" fill="none" stroke="#fff3c4" stroke-width="3" stroke-linecap="round" stroke-dasharray="0 5.600"/>
-    <path d="${mid}" fill="none" stroke="#8a5c17" stroke-width="20"/><path d="${mid}" fill="none" stroke="#fbe6a4" stroke-width="18.600"/>
-    <path d="${mid}" fill="none" stroke="${wine?'#5f1428':'url(#gRoyal)'}" stroke-width="17"/>
-    <use href="#orn" color="${wine?'#2e0611':'#6f4510'}" transform="translate(.8 1)"/><use href="#orn" color="#fff4c9" transform="translate(-.5 -.6)"/><use href="#orn" color="${wine?'#e9c462':'#d9ab45'}"/>
-    <path d="${inner}" fill="none" stroke="#7a4f12" stroke-width="9.500"/><path d="${inner}" fill="none" stroke="url(#gRoyal)" stroke-width="8"/>
-    <path d="${inner}" fill="none" stroke="#b98d3d" stroke-width="6.200" stroke-linecap="round" stroke-dasharray="0 7.400"/><path d="${inner}" fill="none" stroke="#fffaf0" stroke-width="5.200" stroke-linecap="round" stroke-dasharray="0 7.400"/>
-    ${gem(369,260,6)}${gem(31,260,6)}${gem(361,103,4.500)}${gem(39,103,4.500)}${gem(361,417,4.500)}${gem(39,417,4.500)}
-    <g transform="translate(200 18) scale(1.150)">${crest}</g>
-    <g transform="translate(200 492)"><use href="#lfy" transform="translate(6 2) scale(1 -1)"/><use href="#lfy" transform="translate(-6 2) scale(-1 -1)"/>${gem(0,0,8)}<circle cy="23" r="4.500" fill="#fffaf0" stroke="#b98d3d"/></g>`;
-  const box = $('#gal .slides'), th = $('#thumbs'), hue = ['#f6dfd8,#efd3c4','#e3eadb,#cfdcc4','#f5e6cf,#ecd6b2','#ecdfe8,#dccbd9'];
-  const ta = 'M29 3C33 9 40 9 45 14 51 20 55 24 55 34V66Q55 71 50 71H8Q3 71 3 66V34C3 24 7 20 13 14 18 9 25 9 29 3Z';
-  let cur = 0, N = CONFIG.photos.length, items = [];
-  CONFIG.photos.forEach((src, i) => {
-    const ph = document.createElement('div'); ph.className = 'ph'; ph.style.background = `linear-gradient(160deg,${hue[i%4]})`;
-    ph.innerHTML = `<svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.600" aria-hidden="true"><circle cx="30" cy="27" r="10"/><circle cx="51" cy="30" r="9"/><path d="M12 66c0-16 8-24 18-24s14 6 15 11M37 66c1-13 6-21 14-21 9 0 16 8 17 21z"/></svg><span class="label" style="color:inherit">Your photo ${i+1}</span>`;
-    box.append(ph); items[i] = ph;
-    const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Show photo ' + (i+1));
-    b.innerHTML = `<span class="im" style="background:linear-gradient(160deg,${hue[i%4]})">${i+1}</span><svg viewBox="0 0 58 74" aria-hidden="true"><path d="${ta}" fill="none" stroke="#7a4f12" stroke-width="6"/><path d="${ta}" fill="none" stroke="url(#gRoyal)" stroke-width="5"/><path d="${ta}" fill="none" stroke="#fffaf0" stroke-width="1.700" stroke-linecap="round" stroke-dasharray="0 4"/></svg>`;
-    b.onclick = () => go(i); th.append(b);
-    const im = new Image(); im.alt = 'Mohini and Lavesh, photo ' + (i+1);
-    im.onload = () => { if (ph.classList.contains('on')) im.classList.add('on'); ph.replaceWith(im); items[i] = im; const m = im.cloneNode(); m.className = ''; m.alt = ''; $('.im', b).replaceChildren(m); };
-    if (src) im.src = src;
-  });
-  function go(i) { cur = (i + N) % N; items.forEach((e, k) => e.classList.toggle('on', k === cur)); $$('button', th).forEach((b, k) => b.setAttribute('aria-current', k === cur)); }
-  go(0); $('.nav.p').onclick = () => go(cur - 1); $('.nav.n').onclick = () => go(cur + 1);
-  let sx; const gal = $('#gal'); gal.addEventListener('touchstart', e => sx = e.touches[0].clientX, { passive: true });
-  gal.addEventListener('touchend', e => { const d = e.changedTouches[0].clientX - sx; if (Math.abs(d) > 40) go(cur + (d < 0 ? 1 : -1)); });
-  let seen = false; new IntersectionObserver(e => seen = e[0].isIntersecting, { threshold: .5 }).observe(gal);
-  let hold = 0; $('#moments').addEventListener('click', () => hold = 2);
-  if (!calm) setInterval(() => { if (hold > 0) return hold--; if (seen) go(cur + 1); }, 3200);
 })();
 
 /* ---------- RSVP: the button always opens the WhatsApp chat; anything filled in goes along as text ---------- */
